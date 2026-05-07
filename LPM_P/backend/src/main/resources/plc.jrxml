@@ -1,0 +1,55 @@
+<!-- Created with Jaspersoft Studio version 7.0.6.final using JasperReports Library version 7.0.6-5d2a603fdc6b3db8f842a83383e594f41891534d  -->
+<jasperReport name="Blank_A4_1" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="638c1045-a9b3-4c3e-b47a-b461619b6c76">
+	<query language="sql"><![CDATA[]]></query>
+	<field name="id" class="java.lang.Long"/>
+	<field name="building" class="java.lang.String"/>
+	<field name="floor" class="java.lang.String"/>
+	<field name="room" class="java.lang.String"/>
+	<field name="seat" class="java.lang.Long"/>
+	<background splitType="Stretch"/>
+	<title height="58" splitType="Stretch">
+		<element kind="staticText" uuid="d90e3cb6-6ead-4908-b1e3-c0fd35c338a2" x="263" y="16" width="100" height="24" fontSize="17.0">
+			<text><![CDATA[PLACES]]></text>
+		</element>
+	</title>
+	<pageHeader height="12" splitType="Stretch"/>
+	<columnHeader height="30" splitType="Stretch">
+		<element kind="staticText" uuid="992d939d-d9bc-4717-adb7-7fc84f04f4aa" x="0" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="13bff118-2185-45c0-b070-c9a31c7e05e0" x="100" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[BUILDING]]></text>
+		</element>
+		<element kind="staticText" uuid="9c210829-3110-47bf-918c-9d873ab05d28" x="220" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[FLOOR]]></text>
+		</element>
+		<element kind="staticText" uuid="35194405-2bb9-4813-9cf1-f3e99611ac9e" x="460" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[SEAT]]></text>
+		</element>
+		<element kind="staticText" uuid="c838db22-5220-4c1e-8aeb-1de007b92f23" x="340" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[ROOM]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="34" splitType="Stretch">
+			<element kind="textField" uuid="f7f62b90-4327-4190-8158-f8573084c202" x="0" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{id}]]></expression>
+			</element>
+			<element kind="textField" uuid="4ebedfdd-b9d5-4c2d-9d4b-62b4b26ae4a3" x="100" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{building}]]></expression>
+			</element>
+			<element kind="textField" uuid="5c2ca084-da14-4047-8d7d-dcc350f9aa01" x="220" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{floor}]]></expression>
+			</element>
+			<element kind="textField" uuid="bdc7f965-8c9e-4b18-82fd-d8cd6dedab6c" x="340" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{room}]]></expression>
+			</element>
+			<element kind="textField" uuid="2f900ae8-96a9-4f2e-a5a6-8130197e6b3d" x="460" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{seat}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

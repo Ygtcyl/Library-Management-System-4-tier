@@ -1,0 +1,35 @@
+Student
+•
+GET Tüm: GET http://localhost:8080/student
+•
+GET by id: GET http://localhost:8080/student/get/1
+•
+POST add: POST http://localhost:8080/student/add Body (raw JSON): {"name":"Ali","department":"CS"}
+•
+PUT update: PUT http://localhost:8080/student/update/1 Body: {"name":"Ali Veli","department":"EE"}
+•
+DELETE: DELETE http://localhost:8080/student/delete/1
+Place
+•
+GET Tüm: GET http://localhost:8080/place
+•
+GET by id: GET http://localhost:8080/place/get/1
+•
+POST add: POST http://localhost:8080/place/add Body: {"building":"A","floor":"1","room":"101","seat":30}
+•
+PUT update: PUT http://localhost:8080/place/update/1 Body same shape as POST
+•
+DELETE: DELETE http://localhost:8080/place/delete/1
+Reservation
+•
+GET Tüm: GET http://localhost:8080/reservation
+•
+GET joins (DTO): GET http://localhost:8080/reservation/join
+•
+GET by id: GET http://localhost:8080/reservation/get/1
+•
+POST add: POST http://localhost:8080/reservation/add Body example (use ISO datetime: yyyy-MM-ddTHH:mm:ss): { "date":"2026-04-30T10:00:00", "duration":"2026-04-30T12:00:00", "isReserved":true, "student": {"id":1}, "place": {"id":1} }
+•
+PUT update: PUT http://localhost:8080/reservation/update/1 Body same shape as POST
+•
+DELETE: DELETE http://localhost:8080/reservation/delete/1

@@ -1,0 +1,48 @@
+<!-- Created with Jaspersoft Studio version 7.0.6.final using JasperReports Library version 7.0.6-5d2a603fdc6b3db8f842a83383e594f41891534d  -->
+<jasperReport name="Blank_A4_2" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="2001a13f-ecd0-4ae1-9fb0-788057e9aa48">
+	<query language="sql"><![CDATA[]]></query>
+	<field name="id" class="java.lang.Long"/>
+	<field name="date" class="java.time.LocalDateTime"/>
+	<field name="duration" class="java.lang.Double"/>
+	<field name="reserved" class="java.lang.Boolean"/>
+	<background splitType="Stretch"/>
+	<title height="58" splitType="Stretch">
+		<element kind="staticText" uuid="bcb97f93-58a8-4634-808a-de63aaf6fa71" x="230" y="16" width="190" height="24" fontSize="17.0">
+			<text><![CDATA[RESERVATIONS]]></text>
+		</element>
+	</title>
+	<pageHeader height="12" splitType="Stretch"/>
+	<columnHeader height="30" splitType="Stretch">
+		<element kind="staticText" uuid="2d294a95-5631-45a9-a544-e83e4e0c65d1" x="0" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="staticText" uuid="a220ac6c-ec57-43df-b04d-b3c2c46ca28b" x="140" y="5" width="100" height="22" fontSize="14.0">
+			<text><![CDATA[DATE]]></text>
+		</element>
+		<element kind="staticText" uuid="0bb2168c-8a12-47ad-ac3b-8f81197a8d9d" x="260" y="5" width="130" height="22" fontSize="14.0">
+			<text><![CDATA[DURATION]]></text>
+		</element>
+		<element kind="staticText" uuid="2d714f3b-82bf-4260-aedf-c452036407da" x="410" y="5" width="165" height="22" fontSize="14.0">
+			<text><![CDATA[IS_RESERVED]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="34" splitType="Stretch">
+			<element kind="textField" uuid="b72350c1-fb4a-4d12-8fe7-95fde7a20b33" x="0" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{id}]]></expression>
+			</element>
+			<element kind="textField" uuid="847d968c-8b0b-459d-a921-c8cfa88d99c6" x="140" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{date}]]></expression>
+			</element>
+			<element kind="textField" uuid="eff22c6a-15e1-4cf8-b6f2-3790291ccf44" x="270" y="6" width="100" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{duration}]]></expression>
+			</element>
+			<element kind="textField" uuid="1571da61-65c3-42c4-a6c8-b2e6a390cfd4" x="410" y="6" width="130" height="20" fontSize="13.0">
+				<expression><![CDATA[$F{reserved}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
