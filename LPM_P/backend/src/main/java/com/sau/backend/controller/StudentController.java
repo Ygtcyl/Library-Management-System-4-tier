@@ -25,7 +25,7 @@ public class StudentController {
     public ResponseEntity<String> stdPdf() {
         try {
             List<Student> list = studentRepository.findAll();
-            String path = "C:/Users/merto/OneDrive/Masaüstü";
+            String path = "C:/Users/merto/Downloads";
             JRBeanCollectionDataSource dataSource = new JRBeanCollectionDataSource(list);
             File file = ResourceUtils.getFile("classpath:std.jrxml");
             JasperReport jasperReport = JasperCompileManager.compileReport(file.getAbsolutePath());

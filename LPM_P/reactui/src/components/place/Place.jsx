@@ -83,19 +83,19 @@ const Place = () => {
                         <Card.Body>
                             <Form onSubmit={handleSubmit(onAdd)}>
                                 <Form.Group className="mb-3" controlId="building">
-                                    <Form.Control type="text" placeholder="Brand"
+                                    <Form.Control type="text" placeholder="Building"
                                                   {...register("building", {required: true})}/>
-                                    {errors.building && <p style={{color: 'red'}}>Brand is required</p>}
+                                    {errors.building && <p style={{color: 'red'}}>Building is required</p>}
                                 </Form.Group>
                                 <Form.Group className="mb-3" controlId="floor">
-                                    <Form.Control type="text" placeholder="Model"
+                                    <Form.Control type="text" placeholder="Floor"
                                                   {...register("floor", {required: true})}/>
-                                    {errors.floor && <p style={{color: 'red'}}>Model is required</p>}
+                                    {errors.floor && <p style={{color: 'red'}}>Floor is required</p>}
                                 </Form.Group>
                                 <Form.Group className="mb-3" controlId="room">
-                                    <Form.Control type="text" placeholder="Plate"
+                                    <Form.Control type="text" placeholder="Room"
                                                   {...register("room", {required: true})}/>
-                                    {errors.room && <p style={{color: 'red'}}>Plate is required</p>}
+                                    {errors.room && <p style={{color: 'red'}}>Room is required</p>}
                                 </Form.Group>
                                 <Form.Group className="mb-3" controlId="seat">
                                     <Form.Control type="text" placeholder="Seat"
@@ -125,19 +125,19 @@ const Place = () => {
                                 </Form.Group>
 
                                 <Form.Group className="mb-3" controlId="building">
-                                    <Form.Control type="text" placeholder="Place" value={place_.building}
+                                    <Form.Control type="text" placeholder="Building" value={place_.building}
                                                   onChange={(e) =>
                                                       setPlace({...place_, building: e.target.value})}/>
                                 </Form.Group>
 
                                 <Form.Group className="mb-3" controlId="floor">
-                                    <Form.Control type="text" placeholder="Model" value={place_.floor}
+                                    <Form.Control type="text" placeholder="Floor" value={place_.floor}
                                                   onChange={(e) =>
                                                       setPlace({...place_, floor: e.target.value})}/>
                                 </Form.Group>
 
                                 <Form.Group className="mb-3" controlId="room">
-                                    <Form.Control type="text" placeholder="Plate" value={place_.room}
+                                    <Form.Control type="text" placeholder="Room" value={place_.room}
                                                   onChange={(e) =>
                                                       setPlace({...place_, room: e.target.value})}/>
                                 </Form.Group>

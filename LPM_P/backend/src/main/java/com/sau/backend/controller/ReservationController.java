@@ -38,7 +38,7 @@ public class ReservationController {
     public ResponseEntity<String> rsvPdf() {
         try {
             List<Reservation> list = reservationRepository.findAll();
-            String path = "C:/Users/merto/OneDrive/Masaüstü";
+            String path = "C:/Users/merto/Downloads";
             JRBeanCollectionDataSource dataSource = new JRBeanCollectionDataSource(list);
             File file = ResourceUtils.getFile("classpath:rsv.jrxml");
             JasperReport jasperReport = JasperCompileManager.compileReport(file.getAbsolutePath());

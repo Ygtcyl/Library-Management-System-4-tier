@@ -24,7 +24,7 @@ public class PlaceController {
     public ResponseEntity<String> placePdf() {
         try {
             List<Place> list = placeRepository.findAll();
-            String path = "C:/Users/merto/OneDrive/Masaüstü";
+            String path = "C:/Users/merto/Downloads";
             JRBeanCollectionDataSource dataSource = new JRBeanCollectionDataSource(list);
             File file = ResourceUtils.getFile("classpath:plc.jrxml");
             JasperReport jasperReport = JasperCompileManager.compileReport(file.getAbsolutePath());
