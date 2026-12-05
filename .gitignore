@@ -1,2 +1,19 @@
-# Project exclude paths
-/LPM_P/.gradle/
+# Gradle / build output
+.gradle/
+build/
+out/
+bin/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log

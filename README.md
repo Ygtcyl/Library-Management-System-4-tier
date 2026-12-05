@@ -1,4 +1,6 @@
-# LPM_P4 - Library Place Management (4-Tier Architecture)
+# Library Place Reservation — Full-Stack (4-Tier Architecture)
+
+> Part 3 of a three-stage project: [JavaFX desktop app](https://github.com/Ygtcyl/library-place-reservation-javafx) → [Spring Boot REST API](https://github.com/Ygtcyl/library-place-reservation-api) → **Full-stack React app**
 
 This project is a full-stack reservation system for managing:
 - students
@@ -88,9 +90,10 @@ Technologies used:
 Configuration file:
 - `LPM_P/backend/src/main/resources/application.properties`
 
-Default database config in project:
-- URL: `jdbc:postgresql://localhost:5432/lpm_p4`
-- User: `postgres`
+Database settings are read from environment variables (defaults in brackets):
+- `DB_URL` (`jdbc:postgresql://localhost:5432/lpm_p4`)
+- `DB_USERNAME` (`postgres`)
+- `DB_PASSWORD` (`postgres`)
 
 ---
 
